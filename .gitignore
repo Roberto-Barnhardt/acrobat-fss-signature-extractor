@@ -1,0 +1,16 @@
+# Extracted signature images and raw decrypted records (may contain PII)
+out/
+fss_decoded/
+*.png
+*.bin
+acrobat_fss_signature_initials*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db
